@@ -1,0 +1,7 @@
+- [1.プログラムの設計、3つの枠組み](https://docs.google.com/document/d/1WHlNEKhg_iqpEReh0ym9lpMSjmhjrhWGxXcyJ9T6EpY/)
+- [2.SOLID原則1：単一責任の原則(2021)](https://docs.google.com/document/d/15hpRSCA1QDWv8MH1vOZTJ8qrnPVq39NCfzAvmKHm9FA/)
+- [3.SOLID原則2：OPEN・CLOSEDの原則(2021)](https://docs.google.com/document/d/1DRVpIPlE-lMEeOZqPzA3kfO4hJLHhT5ij7tzZ2d7Ids/)
+- [4.SOLID原則3：リスコフの置換原則(2021)](https://docs.google.com/document/d/1HZwvd3D9xl6WKje67xjGv7D6J61q3oN80s153cWqX8A/)
+- [5.SOLID原則4：インターフェース分離の原則(2021)](https://docs.google.com/document/d/17sJ1imhvRp2jPmW7xTcJ2iS3KeUKahFLzVnLWf_Ny8g/)
+- [6.SOLID原則5：依存関係逆転の原則(2021)](https://docs.google.com/document/d/1o9ZfMAkwgBInJSyvRiD9AShPvXH-POsSoAyGseShP48/)
+- [7.SOLID原則：まとめと応用(2021)](https://docs.google.com/document/d/1TVN7JNxIBleC7eoXwCDaEoZSRXwNDpELLOOqcRbC3sU/)
